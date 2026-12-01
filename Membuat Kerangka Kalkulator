@@ -21,3 +21,7 @@ elif operator == "/":
 
 else:
     print("Operator tidak valid!")
+
+elif operator == "-":
+    hasil = angka1 - angka2
+    print("Hasil:", hasil)
