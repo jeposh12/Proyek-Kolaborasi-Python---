@@ -21,6 +21,22 @@ elif operator == "/":
 else:
     hasil = "Operator tidak valid!"
 
-# Menampilkan hasil
-print("============================")
-print("Hasil:", hasil)
+        elif pilihan == "2":
+            hasil = angka1 - angka2
+            operasi = "-"
+
+        elif pilihan == "3":
+            hasil = angka1 * angka2
+            operasi = "*"
+
+        elif pilihan == "4":
+            if angka2 == 0:
+                print("Error: Tidak dapat membagi dengan nol!")
+                continue
+            hasil = angka1 / angka2
+            operasi = "/"
+
+        print(f"Hasil: {angka1} {operasi} {angka2} = {hasil}")
+
+    else:
+        print("Pilihan tidak valid! Silakan coba lagi.")
